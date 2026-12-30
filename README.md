@@ -36,11 +36,10 @@ Without a block it still asks you to confirm that you have read the draft.
 
 ```mermaid
 flowchart TD
-  research["Your facts, then research:<br/>judgments, Acts, web"] --> ask["Questions, if a fact is missing"]
-  ask --> draft["Draft"]
-  draft --> check{"Checks<br/>in code"}
-  check -- "a block" --> blocked["No Word file<br/>until it is settled"]
-  check -- "no block" --> word["Word file in the court's<br/>format, warnings beside it"]
+  ask["Research, then questions"] --> draft["Draft"]
+  draft --> check["Checks in code"]
+  check -- "a block" --> blocked["No Word file yet"]
+  check -- "no block" --> word["Word file, warnings beside it"]
 ```
 
 1. **The verdict comes first.** An answer opens with what stands in the way of filing.
