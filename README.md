@@ -35,15 +35,12 @@ Without a block it still asks you to confirm that you have read the draft.
 ## How a paper is made
 
 ```mermaid
-flowchart LR
-  facts["Facts<br/>and uploads"] --> research["Research<br/>judgments, Acts, web"]
-  research --> ask{"Anything<br/>missing?"}
-  ask -- "yes" --> you["Asks you"]
-  you --> draft["Draft"]
-  ask -- "no" --> draft
+flowchart TD
+  research["Your facts, then research:<br/>judgments, Acts, web"] --> ask["Questions, if a fact is missing"]
+  ask --> draft["Draft"]
   draft --> check{"Checks<br/>in code"}
   check -- "a block" --> blocked["No Word file<br/>until it is settled"]
-  check -- "no block" --> word["Word file in<br/>the court's format,<br/>warnings beside it"]
+  check -- "no block" --> word["Word file in the court's<br/>format, warnings beside it"]
 ```
 
 1. **The verdict comes first.** An answer opens with what stands in the way of filing.
